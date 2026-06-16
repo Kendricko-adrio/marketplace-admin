@@ -6,7 +6,7 @@ import {
   productToCategory,
   categories,
   productImages,
-} from "@/db/schema";
+} from "@/db";
 import { eq, asc, inArray } from "drizzle-orm";
 import { z } from "zod";
 import { unlink } from "fs/promises";

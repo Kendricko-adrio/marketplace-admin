@@ -6,7 +6,7 @@ import {
   productToCategory,
   categories,
   productImages,
-} from "@/db/schema";
+} from "@/db";
 import { eq, desc, sql } from "drizzle-orm";
 import { z } from "zod";
 import { withAuth } from "@/lib/auth-guard";

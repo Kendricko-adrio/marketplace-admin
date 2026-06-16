@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { db } from "@/db";
-import { categories } from "@/db/schema";
+import { categories } from "@/db";
 import { eq } from "drizzle-orm";
 import { withAuth } from "@/lib/auth-guard";
 

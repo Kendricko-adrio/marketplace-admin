@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/db";
-import { orders, orderItems, addresses, auditLogs } from "@/db/schema";
+import { orders, orderItems, addresses, auditLogs } from "@/db";
 import { eq } from "drizzle-orm";
 import { z } from "zod";
 import { withAuth } from "@/lib/auth-guard";
